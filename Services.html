@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Pricing | NENNI'S Kitchen Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="center-box"> 
+  
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">NENNI'S Kitchen Restaurant</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="about.html">we have clear dinning, wide area to host any event and offer good sources</a></li>
+        <li><a href="contact.html">09034567896/09049567469</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section class="page-banner">
+      <h1>Our Services; Wrapping</h1>
+      <p>We have clear dinning and good food because we have good management and professional chefs</p>
+      
+    </section>
+
+    
+    <section class="food-pics">
+      <article class="service-card">
+        <img src="images/staff.jpg" alt="Staff">
+        <h2>[Service / Product 1 Name]</h2>
+        <p>Regular customers gets free drinks due to their regular supports</p>
+        <p class="price"><strong>Price:</strong> UGX [15000]</p>
+        <a href="contact.html" class="cta-btn">Book This Service</a>
+      </article>
+
+      <article class="service-card">
+        <img src="images/fish.jpg" alt="Roasted Fish">
+        <h2>[Service / Product 2 Name]</h2>
+        <p>Customers tests our deliciouse food because they are our boses, their wish is our commands.</p>
+        <p class="price"><strong>Price:</strong> UGX [25000] plus drinks</p>
+        <a href="contact.html" class="cta-btn">Book This Service</a>
+      </article>
+
+      <article class="service-card">
+        <img src="images/flyer.jpg" alt="Food Flyer">
+        <h2>[Service / Product 3 Name]</h2>
+        <p>When the place is looking good our customers also feel pleased with what they eat.</p>
+        <p class="price"><strong>Price:</strong> UGX [2025000] plus drinks</p>
+        <a href="contact.html" class="cta-btn">Book This Service</a>
+      </article>
+    </section>
+
+    
+    <section class="calculator-box">
+
+      <h2>[UGX15000]</h2>
+      <p>Opening plate of rosted fish:</p>
+      
+      <label for="service-select">Choose Service:</label>
+      <select id="service-select">
+        <option value="15000">[Service 1] - UGX 15,000</option>
+        <option value="25000">[Service 2] - UGX 25,000</option>
+        <option value="40000">[Service 3] - UGX 40,000</option>
+      </select>
+
+      <label for="qty-input">Quantity:</label>
+      <input type="number" id="qty-input" value="1" min="1">
+
+      <button type="button" id="calc-btn">Calculate Total</button>
+      <p id="total-output" aria-live="polite"></p>
+    </section>
+  </main>
+
+  
+  <footer>
+    <p>2015, NENNI'S Kitchen Restaurant. Built by [Student Of Uganda Martyrs University].</p>
+    <p>Developer: AYO AMOS | Reg No: 2026-B071-23494</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

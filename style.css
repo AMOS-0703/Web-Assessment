@@ -1,0 +1,65 @@
+/* Base & Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+
+body {
+  
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: orange;
+}
+
+.center-box{
+text-align: center;
+}
+/* Flexbox Navigation */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: #1b4332; /* Replace with your client's brand color */
+  color: #fff;
+}
+
+.food-pics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.food-pics img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s;
+}
+
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Responsive Phone Layout */
+@media (max-width: 768px) {
+  .navbar, .nav-links {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+}
